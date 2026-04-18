@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>DentaCARE</title>
     <!-- Tailwind CSS -->
      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
@@ -11,9 +11,14 @@
     <script src="https://kit.fontawesome.com/f687f45c82.js" crossorigin="anonymous"></script>
 </head>
 <body>
-    <nav class="bg-blue-900 p-6">
-        <div class="container mx-auto flex items-center justify-between">
-            <div class="text-white text-3xl font-bold ml-20">DENTACARE</div>
+    <!-- header -->
+     <header>
+         <nav class="bg-blue-900 shadow-md p-6 transition duration-300 hover:bg-blue-950/30 hover:backdrop-blur-md">
+        <!-- nav buttons -->
+        <div class="flex justify-between items-center w-[1000px] mx-auto">
+
+            <div class="text-white text-3xl font-bold tracking-tight">DENTACARE</div>
+
             <div class="space-x-8 align-middle">
                 <a href="#" class="text-white hover:text-gray-300">Home</a>
                  <a href="#" class="text-white hover:text-gray-300">About</a>
@@ -27,26 +32,38 @@
                         </a>
                      </button>
             </div>
+        </div>
     </nav>
+     </header>
     <!-- hero section -->
-     <div class="relative bg-[url('https://dentalcare-git-master-josh-motions-projects.vercel.app/images/image1.jpg')] bg-cover bg-center h-[80vh] ">
+     <div class="relative bg-[url('https://dentalcare-git-master-josh-motions-projects.vercel.app/images/image1.jpg')] bg-cover bg-center h-[50vh] ">
         <div class="absolute inset-0 bg-black/40"></div>
 
          <div class="relative text-white">
-        <!-- header -->
-        <div>
-             <h1 class="text-6xl text-white font-bold ml-20 py-10">
+        <div class="text-white space-y-6 p-10">
+             <h1 class="text-5xl text-white font-extrabold">
                 Modern Dentistry in a Calm<br> Environment
             </h1>
-            <p class="text-xl text-left text-white ml-20  ">
+            <p class="text-xl">
                 A small river named Duden flows by their place, providing a serene backdrop for your<br>dental care.
             </p>
-            <button class="mt-10 ml-20 transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110">
+            <button class="mt-10 transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110">
                 <a href="" class="bg-blue-600 text-white font-bold py-4 px-4 rounded-xl hover:bg-blue-800">
                     Make an Appointment
                 </a>
             </button>
         </div>
+     </div>
+     <div>
+        <h2 class="text-4xl text-center font-bold mt-25 mb-4">
+            Our Services Keep You Smiling
+        </h2>
+        <p class="text-lg text-center">
+          Discover professional dental services crafted to enhance your smile’s health and beauty.  
+        </p>
+     </div>
+     <div>
+        
      </div>
 </body>
 </html>
